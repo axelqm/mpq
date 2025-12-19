@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MPQ | Arquitectura y Valuación</title>
+  
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Inter:wght@300;400;600&family=Times+New+Roman&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header id="header">
+    <div class="container header-container">
+      <div class="brand">
+        <svg viewBox="0 0 320 350" xmlns="http://www.w3.org/2000/svg" aria-label="MPQ Arquitectos">
+          <defs>
+            <style>
+              .serif-font { font-family: 'Times New Roman', Times, serif; }
+              .sans-font { font-family: Arial, Helvetica, sans-serif; font-weight: bold; }
+            </style>
+          </defs>
+          
+          <rect x="10" y="10" width="90" height="230" fill="#0f5d35" />
+          <text x="55" y="145" fill="white" font-size="60" text-anchor="middle" dominant-baseline="middle" class="serif-font">M</text>
+          
+          <rect x="115" y="10" width="90" height="230" fill="#0f5d35" />
+          <text x="160" y="145" fill="white" font-size="60" text-anchor="middle" dominant-baseline="middle" class="serif-font">P</text>
+          
+          <rect x="220" y="10" width="90" height="230" fill="#00a651" />
+          <text x="265" y="145" fill="white" font-size="60" text-anchor="middle" dominant-baseline="middle" class="serif-font">Q</text>
+          
+          <line x1="10" y1="260" x2="310" y2="260" stroke="#00a651" stroke-width="4" />
+          
+        </svg>
+      </div>
+
+      <nav class="desktop-nav">
+        <a href="#hero">Inicio</a>
+        <a href="#firm">Unidad</a>
+        <a href="#services">Servicios</a>
+        <a href="#contact" class="btn-contact">Contacto</a>
+      </nav>
+
+      <div class="mobile-burger">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu-overlay">
+    <nav class="mobile-nav-links">
+      <a href="#hero">Inicio</a>
+      <a href="#firm">Unidad</a>
+      <a href="#services">Servicios</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </div>
+
+  <section id="hero" class="hero hero-precision">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="overline">León, Guanajuato</p>
+      <h1>Precisión en el Valor.<br></h1>
+      <div class="hero-divider"></div>
+      <p class="tagline">Arquitectura & Unidad de Valuación.</p>
+      <a href="#firm" class="scroll-down-btn">
+        <span>Descubrir</span>
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+  </section>
+
+  <section class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-box">
+        <h3 class="counter" data-target="6">0</h3> <p>Años de Trayectoria</p>
+      </div>
+      <div class="stat-box">
+        <h3 class="counter" data-target="300">0</h3>
+        <p>Avalúos</p>
+      </div>
+      <div class="stat-box">
+        <h3 class="counter" data-target="50">0</h3>
+        <p>Proyectos</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="firm" class="firm-section">
+    <div class="container firm-grid">
+      <div class="firm-text reveal-left">
+        <h2>Solidez Técnica &<br>Visión Contemporánea</h2>
+        <p>MPQ Arquitectos nace de la convergencia entre la exactitud financiera y la creatividad espacial. En un mercado inmobiliario dinámico como el del Bajío, ofrecemos la certeza que sus inversiones requieren.</p>
+        <p>Nuestra metodología integra análisis de mercado rigurosos con propuestas arquitectónicas que maximizan la plusvalía.</p>
+        <a href="#contact" class="text-link">Solicitar Cotización <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="firm-img reveal-right">
+        <img src="imgs/iconmpq.jpg" alt="ICON MPQ">
+        <div class="img-badge">
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services-section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Áreas de Práctica</h2>
+        <div class="line-decor"></div>
+      </div>
+      
+      <div class="services-grid">
+        <div class="service-item">
+          <div class="service-icon">
+            <i class="fas fa-balance-scale"></i>
+          </div>
+          <h3>Valuación Inmobiliaria</h3>
+          <p>Dictámenes de valor con validez oficial para créditos hipotecarios, traslado de dominio, juicios y fines comerciales.</p>
+          <ul class="sub-list">
+            <li>Fiscal & Catastral</li>
+            <li>Bancario</li>
+            <li>Maquinaria y Equipo</li>
+          </ul>
+        </div>
+
+        <div class="service-item highlight-item">
+          <div class="service-icon">
+            <i class="fas fa-pencil-ruler"></i>
+          </div>
+          <h3>Arquitectura y Diseño</h3>
+          <p>Desarrollo integral de proyectos ejecutivos. Fusionamos estética moderna con funcionalidad operativa.</p>
+          <ul class="sub-list">
+            <li>Residencial</li>
+            <li>Comercial y Corporativo</li>
+            <li>Diseño de Interiores</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="cta-overlay"></div>
+    <div class="container cta-content">
+      <h2>Transformamos espacios.<br>Evaluamos valor.</h2>
+      <a href="#contact" class="btn-white">Iniciar Consulta</a>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="brand-footer">MPQ<span>.</span></div>
+        <p>Arquitectos SA de CV</p>
+        <div class="social-links">
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <p><i class="fas fa-map-marker-alt"></i> León, Gto.</p>
+        <p><i class="fas fa-phone"></i>(477) 392-2838 </p>
+        <p><i class="fas fa-envelope"></i>mpqfacturacion22@gmail.com</p>
+      </div>
+
+      <div class="footer-col form-col">
+    <h4>Envíenos un mensaje</h4>
+    <form action="https://formsubmit.co/mpqfacturacion22@gmail.com" method="POST">
+        
+        <input type="hidden" name="_subject" value="Nuevo Contacto desde Web MPQ">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://mpq.mx/#contact">
+
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="email" name="email" placeholder="Email Corporativo" required>
+        <input type="text" name="mensaje" placeholder="Mensaje" required style="margin-bottom: 10px; background: #222; border: 1px solid #333; padding: 12px; color: white; width: 100%;">
+
+        <button type="submit">Enviar</button>
+    </form>
+</div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 MPQ Arquitectos. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
